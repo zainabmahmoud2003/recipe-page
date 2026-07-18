@@ -136,15 +136,12 @@ table {
     border-collapse: collapse;
 }
 
-table tr {
-    display: flex;
-}
-
 table td {
     border-bottom: 1px solid hsl(30, 18%, 87%);
     padding: 12px 30px;
     width: 100%;
     height: 100%;
+    padding-right: 200px;
 }
 
 
@@ -159,7 +156,6 @@ table tr:last-child td {
 table td:last-child {
     color: hsl(14, 45%, 36%);
     font-weight: bold;
-    flex-grow: 1;
 }
 
 footer {
