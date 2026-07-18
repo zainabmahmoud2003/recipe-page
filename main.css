@@ -139,9 +139,8 @@ table {
 table td {
     border-bottom: 1px solid hsl(30, 18%, 87%);
     padding: 12px 30px;
-    width: 100%;
+    width: 50%;
     height: 100%;
-    padding-right: 200px;
 }
 
 
